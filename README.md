@@ -1,10 +1,14 @@
-# homebrew-ethernity
+# This tap has moved
 
-Homebrew tap for Ethernity.
+Ethernity is now in [MinorGlitch/homebrew-tap](https://github.com/MinorGlitch/homebrew-tap):
 
-Install:
+```sh
+brew install minorglitch/tap/ethernity
+```
 
-```bash
-brew tap MinorGlitch/ethernity
-brew install ethernity
+If you installed it from this tap, remove the old version first. Your backups and settings stay.
+
+```sh
+brew uninstall ethernity
+brew untap minorglitch/ethernity
 ```
